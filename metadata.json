@@ -1,0 +1,6 @@
+{
+  "name": "Code School",
+  "description": "ইন্টারেক্টিভ ওয়েব ডেভলপমেন্ট কোড এডিটর এবং এআই গাইড সহকারী",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
